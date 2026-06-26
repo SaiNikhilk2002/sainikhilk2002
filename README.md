@@ -92,8 +92,8 @@
 
 ### 🚀 Featured Project
 
-<a href="https://github.com/sainikhilk2002/fluentai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sainikhilk2002&repo=fluentai&theme=tokyonight&hide_border=true&bg_color=0D0F1A&title_color=6366F1&icon_color=8B5CF6&text_color=E0E7FF&description_lines_count=3" alt="FluentAI repo card" />
+<a href="https://github.com/SaiNikhilk2002/fluent-ai">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SaiNikhilk2002&repo=fluent-ai&theme=tokyonight&hide_border=true&bg_color=0D0F1A&title_color=6366F1&icon_color=8B5CF6&text_color=E0E7FF&description_lines_count=3" alt="FluentAI repo card" />
 </a>
 
 > **FluentAI** — An AI-powered communication coach built with FastAPI, Groq (Llama 3.3 70B + Whisper), React Native (Expo), and Supabase. Real-time grammar correction, fluency scoring, phrase drills, and voice conversations — all in a polished mobile app.
